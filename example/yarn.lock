@@ -3993,10 +3993,10 @@ fb-watchman@^2.0.0:
   dependencies:
     bser "2.1.1"
 
-fidel-react-native@3.2.2:
-  version "3.2.2"
-  resolved "https://registry.yarnpkg.com/fidel-react-native/-/fidel-react-native-3.2.2.tgz#d4173722f50c6b446e4beb61691e801e3c135669"
-  integrity sha512-6UNjgY3IxyQ5i5Od5KZeF3AJDCtzCoTsCXLZDxl00p/nbbCfkg4iaZS429UBqhdr7RFoWD66+rmsX2m83pSxEA==
+fidel-react-native@3.2.3:
+  version "3.2.3"
+  resolved "https://registry.yarnpkg.com/fidel-react-native/-/fidel-react-native-3.2.3.tgz#94a622287d15c8ef6dcdd511e413a6a7ec3dfabd"
+  integrity sha512-yRflepBado0N/nh8E0Kcvp7VQtoDVc9RWz7xam/rCY2X9cJDC67jcsPbmHEeO5k9+rYOQGSA+esapS3AWCjM4w==
 
 file-entry-cache@^6.0.1:
   version "6.0.1"
@@ -6885,9 +6885,9 @@ supports-preserve-symlinks-flag@^1.0.0:
   integrity sha512-ot0WnXS9fgdkgIcePe6RHNk1WA8+muPa6cSjeR3V8K27q9BB1rTE3R1p7Hv0z1ZyAc8s6Vvv8DIyWf681MAt0w==
 
 terser@^5.15.0:
-  version "5.46.1"
-  resolved "https://registry.yarnpkg.com/terser/-/terser-5.46.1.tgz#40e4b1e35d5f13130f82793a8b3eeb7ec3a92eee"
-  integrity sha512-vzCjQO/rgUuK9sf8VJZvjqiqiHFaZLnOiimmUuOKODxWL8mm/xua7viT7aqX7dgPY60otQjUotzFMmCB4VdmqQ==
+  version "5.51.4"
+  resolved "https://registry.yarnpkg.com/terser/-/terser-5.51.4.tgz#b3874fdb414054ec2cb54522fef78c6773a0fc85"
+  integrity sha512-VPi1CkDvCWLGUVIToctNBG+NdHbSXwOPjHJnQ3pdB0XknaldnI76wSkAFOGxV2ZdkzOP5d6gpQ5c58XvDghRvw==
   dependencies:
     "@jridgewell/source-map" "^0.3.3"
     acorn "^8.15.0"
